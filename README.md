@@ -155,6 +155,11 @@ The following tools require human confirmation before execution:
 - `GoogleSlides_CommentOnPresentation`
 - `GoogleSlides_CreatePresentation`
 - `GoogleSlides_CreateSlide`
+- `GoogleSlides_CreateOrEditPresentation`
+- `GoogleSlides_CreatePresentationComment`
+- `GoogleSlides_CreatePresentationFromTemplate`
+- `GoogleSlides_ResolveComment`
+- `GoogleSlides_SavePresentation`
 
 
 ## Getting Started
